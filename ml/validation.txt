@@ -1,0 +1,22 @@
+patient synthetic rule reproduction only
+              precision    recall  f1-score   support
+
+   High Risk     0.9362    0.9462    0.9412       372
+    Low Risk     0.7817    0.8287    0.8045       216
+      Normal     0.9782    0.9510    0.9644       612
+
+    accuracy                         0.9275      1200
+   macro avg     0.8987    0.9086    0.9033      1200
+weighted avg     0.9298    0.9275    0.9284      1200
+
+equipment synthetic rule reproduction only
+                         precision    recall  f1-score   support
+
+  High Maintenance Risk     0.9490    0.9157    0.9321       427
+   Low Maintenance Risk     0.9360    0.8764    0.9052       267
+Medium Maintenance Risk     0.8717    0.9269    0.8985       506
+
+               accuracy                         0.9117      1200
+              macro avg     0.9189    0.9063    0.9119      1200
+           weighted avg     0.9135    0.9117    0.9119      1200
+

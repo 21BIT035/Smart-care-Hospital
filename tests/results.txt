@@ -1,0 +1,17 @@
+  ✔ authentication and role boundaries (2155.846843ms)
+  ✔ admission race, stale transfer, move, discharge and cleaning (691.723128ms)
+  ✔ rollback after a unique-index error and restart recovery (53.001429ms)
+  ✔ clinical notes, model history and alert deduplication (346.516846ms)
+  ✔ real-time refresh and alert transitions (198.264451ms)
+  ✔ equipment service and thresholds (348.73149ms)
+  ✔ unused resources can be removed, historical resources are retained (132.933548ms)
+  ✔ staff creation, reset, forced change, revocation and logout (3375.803049ms)
+✔ Standalone MongoDB + Express + Socket.IO + FastAPI (26037.828996ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 27222.291961
